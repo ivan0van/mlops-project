@@ -1,0 +1,260 @@
+{
+  "size": 100000,
+  "self_ids": [
+    1,
+    9265,
+    18444,
+    27647,
+    36841,
+    46056,
+    55257,
+    64483,
+    73710,
+    82886,
+    92064,
+    101238
+  ],
+  "hits": 6,
+  "results": [
+    {
+      "query": "Oil and Economy Cloud Stocks' Outlook (Reuters)",
+      "expected": 3,
+      "reason": "Прогноз для фондового рынка на фоне дорогой нефти.",
+      "ids": [
+        25221,
+        4976,
+        24453,
+        47092,
+        4965
+      ],
+      "hit": false,
+      "texts": [
+        "Reuters - Investors are expected to focus on oil prices and corporate earnings outlooks this week, and the slightest warning about company revenues could weigh on stocks.",
+        "Reuters - Yields on U.S. Treasuries held near recent lows on Friday as oil topped $49 a barrel, threatening the outlook for both the economy and stocks.",
+        "Reuters - Investors are expected to focus on oil prices and corporate earnings outlooks next week, and the slightest warning about company revenues could weigh on stocks.",
+        "Reuters - High oil prices pose a risk to the global economy, but the economic outlook for 2005 is still favorable, the Group of Seven nations said in a statement following their meeting on Friday.",
+        "NEW YORK (Reuters) - Yields on U.S. Treasuries held near recent lows on Friday as oil topped $49 a barrel, threatening the outlook for both the economy and stocks."
+      ]
+    },
+    {
+      "query": "Shell 'could be target for Total'",
+      "expected": 20,
+      "reason": "Сообщение о возможной покупке Shell компанией Total.",
+      "ids": [
+        9073,
+        29956,
+        76015,
+        49867,
+        14617
+      ],
+      "hit": false,
+      "texts": [
+        "Shell agreed today to finalized settlements with U.S. and UK regulators over its mis-statement of proven oil reserves.",
+        "AP - The former chairman of Royal Dutch/Shell Group, Sir Philip Watts, petitioned a British regulatory body for permission to challenge some of its findings on Shell's oil reserves scandal.",
+        "Oil giant Shell swept aside nearly 100 years of history today when it unveiled plans to merge its UK and Dutch parent companies. Shell said scrapping its twin-board structure",
+        "Microsoft says the scripting platform, called Shell, is not final.",
+        "Royal Dutch/Shell Group (RD.AS: Quote, Profile, Research) (SHEL.L: Quote, Profile, Research) said it would jointly operate 180 gas stations in China by the end of 2004, the"
+      ]
+    },
+    {
+      "query": "Microsoft's blast from the past",
+      "expected": 333,
+      "reason": "Годовщина MSBlast и выход SP2 для Windows XP.",
+      "ids": [
+        18911,
+        53669,
+        2141,
+        383,
+        16736
+      ],
+      "hit": false,
+      "texts": [
+        "Two people were killed and 10 wounded in a bomb blast in Bangladesh 's northeastern Sylhet town on Sunday, police said. They said the blast occurred outside a cinema hall in the town, 219 miles from Dhaka.",
+        "Microsoft blasts revelation of vulnerability in Word application.",
+        "Interior Ministry officials had earlier said the blast on Tuesday was caused by a car bomb. At least five cars were ...",
+        "Teen faces prison for unleashing malicious variant of MS Blaster worm last year.",
+        "By cutting WinFS from Longhorn and indefinitely delaying the storage system, Microsoft Corp. has also again delayed the Microsoft Business Framework (MBF), a new Windows programming layer that is closely tied to WinFS."
+      ]
+    },
+    {
+      "query": "Muddling Through (or Not): Mid-2004 Update on the Philippines",
+      "expected": 710,
+      "reason": "Положение на Филиппинах после выборов.",
+      "ids": [
+        75266,
+        2872,
+        64,
+        2971,
+        710
+      ],
+      "hit": true,
+      "texts": [
+        "PHILIPPINES: The tides of mud carved a random trail of destruction through Philippine towns, robbing already impoverished residents of children, houses and hope.",
+        "AFP - Stunned residents picked their way through a wasteland of mud and rubble to leave storm-ravaged areas of the Philippines as the government said it has run out of money to pay for relief services.",
+        "Globalization does strange things to people. A day in the life of a Manila Philippines based business consultant - proving that you really CAN talk about Muddy Walters, bluegrass and work all on the same page...",
+        "Canadian Press - REAL, Philippines (AP) - Relief crews battling walls of mud and lashing rain to reach villages still isolated days after back-to-back storms devastated the northeastern Philippines have found 51 more bodies, taking the death toll to at least 740 people, officials said Tuesday.",
+        "Looks like the Philippines, despite itself, has survived the election without excessive violence, major civil unrest, or untoward People Power eruptions. GMA finally has that elusive electoral mandate, and the air of uncertainty that pervaded Manila in the weeks leading up to the election has given way to (for some) an air of cautious optimism or (for others) resignation that nothing ever changes much in the Philippines and that the strong leadership and fundamental changes needed to save the country are long shots."
+      ]
+    },
+    {
+      "query": "No Respite for Microsoft",
+      "expected": 965,
+      "reason": "Европейская антимонопольная проверка сделки Microsoft и Time Warner.",
+      "ids": [
+        87947,
+        51798,
+        59174,
+        84960,
+        30164
+      ],
+      "hit": false,
+      "texts": [
+        "Will Microsoft Lose The Browser Wars? Until recently, software giant, Microsoft's Internet Explorer Web browser enjoyed a relatively unchallenged position as the most popular Web browser in the world. Despite lawsuits and charges of unfair competition from the likes of Netscape and others, Microsoft dominates browser software with over 90 market share. Microsoft's ...",
+        "Users of the Treo smartphone will get out-of-the-box compatibility with Microsoft 's Exchange Server, thanks to a licensing deal between Milpitas, Calif.",
+        "The new patches apply to a variety of products, including some versions of Microsoft 's Windows operating system and server software, its Internet Explorer Web browser and Excel spreadsheet program.",
+        "Microsoft 's Internet Explorer is the default Web browser for Windows users, but it may not be the best choice for your organization.",
+        "A spokesman for Germany's Federal Office for Information Security has said users should consider alternatives to Microsoft's Internet Explorer Web browser, but it didn't recommend that they steer clear of Microsoft products."
+      ]
+    },
+    {
+      "query": "UN urged to punish Burundian Hutu rebels",
+      "expected": 3463,
+      "reason": "Обращение африканских лидеров в Совбез ООН по поводу повстанцев в Бурунди.",
+      "ids": [
+        3463,
+        2387,
+        8237,
+        5730,
+        1326
+      ],
+      "hit": true,
+      "texts": [
+        "AFRICAN leaders appealed to the United Nations Security Council yesterday to impose sanctions on the Burundian rebel group that claimed responsibility for the massacre of at least 160 refugees at a UN camp in Burundi.",
+        "BUJUMBURA, Burundi -- Burundi and Rwanda threatened yesterday to send soldiers into neighboring Congo to hunt down Hutu extremists responsible for slaughtering more than 160 Congolese Tutsi refugees at a UN camp in Burundi -- deployments that could reignite a regional conflict in this part of Africa.",
+        "AFP - The Hutu rebel movement which has claimed responsibility for last week's massacre of about 160 Congolese Tutsis at a refugee camp in Burundi said it was ready to appear before an international tribunal.",
+        "The Hutu rebel movement which claims responsibility for last week 's massacre of Congolese Tutsis at a refugee camp in Burundi says, unrepentantly, it is ready to appear before an international tribunal.",
+        "Reuters - The Burundian army said on Tuesday it might cross into neighboring Congo to pursue rebels and militia it blames for massacring 160 Congolese Tutsi refugees at a camp in western Burundi."
+      ]
+    },
+    {
+      "query": "Blue Chips Nudge Ahead, Oil Eases",
+      "expected": 9142,
+      "reason": "Биржевой обзор США с динамикой акций и нефти.",
+      "ids": [
+        43213,
+        43922,
+        7569,
+        51477,
+        50630
+      ],
+      "hit": false,
+      "texts": [
+        "U.S. blue chips were higher today, led by shares of major oil producers benefiting from higher crude oil prices, which broke through the $50 a barrel mark.",
+        "NEW YORK (Reuters) - U.S. blue chips slid back into the red on Wednesday as oil company shares fell on a report showing an unexpected rise in U.S. oil inventories last week, which drove oil prices lower.",
+        "Newest P4 chips, the 500 series, drop in price by 18 percent to 35 percent; a host of other chips are cheaper now as well.",
+        "Singapore shares ended higher Wednesday led by selected blue chips, with investors expecting the market rally to continue, traders said.",
+        "US blue chips edged down on Tuesday as oil jumped to another record and government data on the services sector showed that growth was slower than expected last month."
+      ]
+    },
+    {
+      "query": "Gatland hits back at Woodward",
+      "expected": 18561,
+      "reason": "Ответ Гэтленда на критику Вудворда.",
+      "ids": [
+        18561,
+        16406,
+        18318,
+        18537,
+        61954
+      ],
+      "hit": true,
+      "texts": [
+        "Wasps coach Warren Gatland has taken a swipe at Sir Clive Woodward 's criticism of top flight domestic clubs. Woodward blamed lack of co-operation from Premiership bosses for his decision to quit and singled out Gatland and Bath 's John Connolly.",
+        "Former England centre Jeremy Guscott has tipped Sir Clive Woodward to be a success if he does move into football. Woodward resigned as England rugby coach on Wednesday and has been linked with a move to football",
+        "SIR CLIVE WOODWARD left office yesterday still furious at the failure to build on England 's World Cup triumph. The biggest voice in the sport was never likely to go quietly but Woodward did not pull any punches",
+        "Lawrence Dallaglio and Wasps rugby chief Warren Gatland tonight defended the double champions from criticism by Sir Clive Woodward.",
+        "Sir Clive Woodward has confirmed that he will be pursuing a career outside of rugby union, but he refuses to be drawn on whether it will be at Southampton football club."
+      ]
+    },
+    {
+      "query": "Philips Warns on Chip Sales (Reuters)",
+      "expected": 38071,
+      "reason": "Снижение прогноза по полупроводниковому подразделению Philips.",
+      "ids": [
+        93780,
+        38295,
+        38070,
+        36047,
+        38071
+      ],
+      "hit": true,
+      "texts": [
+        "AMSTERDAM (Reuters) - Philips Electronics said it will write off $753 million for its healthcare unit MedQuist, leaving analysts wondering if Philips will need to restate its earnings.",
+        "AMSTERDAM (Reuters) - Philips, Europe's top consumer electronics group, cut the sales forecast for its closely watched chip unit on Friday and predicted much smaller growth for the semiconductor industry next year.",
+        "Reuters - Swiss Re led European shares lower on Friday, but Dutch conglomerate Philips helped limit market losses as a chip sales warning was not as bad as feared.",
+        "Philips' chip chief to return to U.S. in move that makes some analysts jumpy.",
+        "Reuters - Europe's top consumer electronics group Philips cut the forecast for its closely watched chip unit on Friday and predicted a significant slowdown for the semiconductor industry next year."
+      ]
+    },
+    {
+      "query": "US Releases Senior Aide to Sadr",
+      "expected": 54006,
+      "reason": "Освобождение помощника Муктады ас-Садра.",
+      "ids": [
+        54006,
+        14134,
+        14716,
+        53485,
+        2918
+      ],
+      "hit": true,
+      "texts": [
+        "The US military released a senior aide to the rebellious Shiite cleric Moqtada Sadr on Thursday, and Sadr aides said momentum was growing toward an agreement to disband the",
+        "AP - U.S. military officials and representatives of rebel Shiite cleric Muqtada al-Sadr held talks Sunday aimed at reducing violence in the restive Baghdad slum of Sadr City, a day after clashes there killed 10 people, officials said. British forces in the southern city of Basra, also the site of recent fighting, held similar talks with al-Sadr officials there.",
+        "BEIRUT, Lebanon (Reuters) - A top aide to Iraq's rebel Shi'ite leader Moqtada al-Sadr called on the Mehdi Army militia Monday to cease fire across Iraq and said Sadr was preparing to announce plans for a major political program.",
+        "A top aide to radical Iraqi cleric Moqtada al-Sadr was freed from US detention on Thursday, an aide to Sadr said. Sheikh Moayad al-Khazraji, who was believed to have been held",
+        "BAGHDAD (Reuters) - Anti-US cleric Moqtada al-Sadr and his followers are ready to leave the Imam Ali shrine in Najaf if American-led forces pull back from the holy Shi 'ite site, an aide to Sadr says."
+      ]
+    },
+    {
+      "query": "Ruling backs FPL rate decrease",
+      "expected": 70222,
+      "reason": "Судьба снижения тарифа Florida Power & Light.",
+      "ids": [
+        34730,
+        35721,
+        39582,
+        49551,
+        35588
+      ],
+      "hit": false,
+      "texts": [
+        "NEW YORK - In a widely expected move, the Federal Reserve (search) Tuesday raised its target for the federal funds rate by 25 basis points to 1.75 percent, its third rate increase in a row.",
+        "THE US Federal Reserve has raised interest rates for the third time this year in spite of a renewed surge in oil prices. The widely expected move took the funds rate up a quarter-point to 1.75 per cent, following similar moves in August and June.",
+        "The level at which the Federal Reserve 's federal funds rate, the overnight rate charged between banks, neither stimulates nor slows economic growth.",
+        "PHILADELPHIA (Reuters) - The U.S. economy has come through its recent soft patch and the Federal Reserve still has some way to go to restore interest rates to more normal levels, Fed officials said on Monday.",
+        "The Federal Reserve raised a key interest rate another quarter- percentage point Tuesday, continuing its campaign to gradually remove the cheap money stimulus that it used to help jump-start the recovery from the 2001 recession."
+      ]
+    },
+    {
+      "query": "GM and Ford SUVs to add safety feature",
+      "expected": 90161,
+      "reason": "Системы защиты от опрокидывания во внедорожниках GM и Ford.",
+      "ids": [
+        90102,
+        79828,
+        88498,
+        90161,
+        88695
+      ],
+      "hit": true,
+      "texts": [
+        "General Motors Corp and the Ford Motor Co will offer anti-rollover technology as standard equipment on 1.8 million of their SUVs next year, in a sweeping adoption of the safety technology.",
+        "Reuters. Mazda intends to launch a hybrid SUV using technology from Ford, which owns 33.4 of the Japanese automaker. Through our partnership with Ford, we are now proceeding with the development of a hybrid",
+        "Electronic anti-rollover systems will become standard equipment on 1.8 million sport utility vehicles from GM and Ford in 2005, the automakers announced today.",
+        "DETROIT -- Electronic anti-rollover systems will become standard equipment on 1.8 million sport-utility vehicles from GM and Ford in 2005, the automakers announced last week.",
+        "General Motors Corp. and Ford Motor Co., responding to growing concerns about the safety and stability of sport utility vehicles, said Thursday"
+      ]
+    }
+  ]
+}

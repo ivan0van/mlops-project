@@ -1,0 +1,62 @@
+[
+  {
+    "query": "Oil and Economy Cloud Stocks' Outlook (Reuters)",
+    "expected": 3,
+    "reason": "Прогноз для фондового рынка на фоне дорогой нефти."
+  },
+  {
+    "query": "Shell 'could be target for Total'",
+    "expected": 20,
+    "reason": "Сообщение о возможной покупке Shell компанией Total."
+  },
+  {
+    "query": "Microsoft's blast from the past",
+    "expected": 333,
+    "reason": "Годовщина MSBlast и выход SP2 для Windows XP."
+  },
+  {
+    "query": "Muddling Through (or Not): Mid-2004 Update on the Philippines",
+    "expected": 710,
+    "reason": "Положение на Филиппинах после выборов."
+  },
+  {
+    "query": "No Respite for Microsoft",
+    "expected": 965,
+    "reason": "Европейская антимонопольная проверка сделки Microsoft и Time Warner."
+  },
+  {
+    "query": "UN urged to punish Burundian Hutu rebels",
+    "expected": 3463,
+    "reason": "Обращение африканских лидеров в Совбез ООН по поводу повстанцев в Бурунди."
+  },
+  {
+    "query": "Blue Chips Nudge Ahead, Oil Eases",
+    "expected": 9142,
+    "reason": "Биржевой обзор США с динамикой акций и нефти."
+  },
+  {
+    "query": "Gatland hits back at Woodward",
+    "expected": 18561,
+    "reason": "Ответ Гэтленда на критику Вудворда."
+  },
+  {
+    "query": "Philips Warns on Chip Sales (Reuters)",
+    "expected": 38071,
+    "reason": "Снижение прогноза по полупроводниковому подразделению Philips."
+  },
+  {
+    "query": "US Releases Senior Aide to Sadr",
+    "expected": 54006,
+    "reason": "Освобождение помощника Муктады ас-Садра."
+  },
+  {
+    "query": "Ruling backs FPL rate decrease",
+    "expected": 70222,
+    "reason": "Судьба снижения тарифа Florida Power & Light."
+  },
+  {
+    "query": "GM and Ford SUVs to add safety feature",
+    "expected": 90161,
+    "reason": "Системы защиты от опрокидывания во внедорожниках GM и Ford."
+  }
+]
